@@ -1,0 +1,134 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 8.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       157,          7]
+NotebookDataLength[      3527,        124]
+NotebookOptionsPosition[      3000,        100]
+NotebookOutlinePosition[      3342,        115]
+CellTagsIndexPosition[      3299,        112]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"Integrate", "[", 
+   RowBox[{
+    SuperscriptBox["E", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"-", "0.5"}], "*", 
+       RowBox[{"(", 
+        RowBox[{
+         SuperscriptBox["x", "2"], "+", 
+         SuperscriptBox["y", "2"]}], ")"}]}], "-", 
+      RowBox[{"0.5", "*", 
+       RowBox[{"(", 
+        RowBox[{
+         SuperscriptBox["x", "4"], "+", 
+         SuperscriptBox["y", "4"]}], ")"}]}]}]], ",", 
+    RowBox[{"{", 
+     RowBox[{"x", ",", 
+      RowBox[{"-", "1"}], ",", "1"}], "}"}], ",", 
+    RowBox[{"{", 
+     RowBox[{"y", ",", 
+      RowBox[{"-", "1"}], ",", "1"}], "}"}]}], "]"}], "//", "N"}]], "Input",
+ CellChangeTimes->{{3.635880041050048*^9, 3.6358800846549263`*^9}, {
+  3.6358801163721914`*^9, 3.635880119351797*^9}, {3.635880201997613*^9, 
+  3.635880223243251*^9}, {3.635886843258417*^9, 3.6358869823683186`*^9}, {
+  3.635887529710168*^9, 3.6358875851580667`*^9}, {3.6358893577421007`*^9, 
+  3.6358893695895214`*^9}}],
+
+Cell[BoxData["2.518898687813211`"], "Output",
+ CellChangeTimes->{{3.635880092987341*^9, 3.635880120006998*^9}, {
+  3.635880207958823*^9, 3.635880224335253*^9}, {3.6358869606862326`*^9, 
+  3.6358869868495264`*^9}, {3.6358875504476047`*^9, 3.635887590742876*^9}, {
+  3.6358893632071104`*^9, 3.6358893738221292`*^9}}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"Erf", "[", 
+   FractionBox["1", 
+    SqrtBox["2"]], "]"}], "//", "N"}]], "Input",
+ CellChangeTimes->{{3.6358804870043325`*^9, 3.6358805064829693`*^9}}],
+
+Cell[BoxData["0.6826894921370859`"], "Output",
+ CellChangeTimes->{{3.635880502499962*^9, 3.6358805071381702`*^9}}]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Integrate", "[", 
+  RowBox[{
+   SuperscriptBox["E", 
+    FractionBox[
+     RowBox[{"-", 
+      RowBox[{"(", 
+       RowBox[{
+        SuperscriptBox["x", "2"], "+", 
+        SuperscriptBox["y", "2"]}], ")"}]}], "2"]], ",", 
+   RowBox[{"{", 
+    RowBox[{"x", ",", 
+     RowBox[{"-", "1"}], ",", "1"}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"y", ",", 
+     RowBox[{"-", "1"}], ",", "1"}], "}"}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.635890511031803*^9, 3.6358905334786434`*^9}}],
+
+Cell[BoxData[
+ RowBox[{"2", " ", "\[Pi]", " ", 
+  SuperscriptBox[
+   RowBox[{"Erf", "[", 
+    FractionBox["1", 
+     SqrtBox["2"]], "]"}], "2"]}]], "Output",
+ CellChangeTimes->{{3.63589051451661*^9, 3.6358905345394454`*^9}}]
+}, Open  ]]
+},
+WindowSize->{707, 505},
+WindowMargins->{{0, Automatic}, {Automatic, 0}},
+FrontEndVersion->"8.0 for Microsoft Windows (64-bit) (November 7, 2010)",
+StyleDefinitions->"Default.nb"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[579, 22, 977, 27, 43, "Input"],
+Cell[1559, 51, 314, 4, 30, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[1910, 60, 186, 5, 52, "Input"],
+Cell[2099, 67, 114, 1, 30, "Output"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[2250, 73, 507, 16, 52, "Input"],
+Cell[2760, 91, 224, 6, 50, "Output"]
+}, Open  ]]
+}
+]
+*)
+
+(* End of internal cache information *)
+
